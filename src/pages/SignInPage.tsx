@@ -12,8 +12,10 @@ export function SignInPage(): JSX.Element {
       <Box pt={100} pb={200}>
         <SignInForm
           projectId={import.meta.env.MEDPLUM_PROJECT_ID}
-          googleClientId={import.meta.env.GOOGLE_CLIENT_ID}
+          // MiniPACS: sin boton de Google, solo mail y contrasenia
+          // googleClientId={import.meta.env.GOOGLE_CLIENT_ID}
           clientId={import.meta.env.MEDPLUM_CLIENT_ID}
+          onForgotPassword={() => navigate('/resetpassword')?.catch(console.error)}
           onSuccess={() => navigate('/')?.catch(console.error)}
         >
           <h2>Sign in to Foo Medical</h2>

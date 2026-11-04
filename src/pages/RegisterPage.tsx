@@ -13,7 +13,8 @@ export function RegisterPage(): JSX.Element {
         <RegisterForm
           type="patient"
           projectId={import.meta.env.MEDPLUM_PROJECT_ID}
-          googleClientId={import.meta.env.GOOGLE_CLIENT_ID}
+          // MiniPACS: sin boton de Google, solo mail y contrasenia
+          // googleClientId={import.meta.env.GOOGLE_CLIENT_ID}
           clientId={import.meta.env.MEDPLUM_CLIENT_ID}
           recaptchaSiteKey={import.meta.env.RECAPTCHA_SITE_KEY}
           onSuccess={() => navigate('/')?.catch(console.error)}
