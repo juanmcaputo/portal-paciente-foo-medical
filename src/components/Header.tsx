@@ -17,8 +17,9 @@ import { Link, useNavigate } from 'react-router';
 import classes from './Header.module.css';
 import { Logo } from './Logo';
 
-const navigation = [
-  { name: 'Historial médico', href: '/health-record' },
+const navigation: { name: string; href: string }[] = [
+  // MiniPACS: "Historial médico" repetia el menu lateral y era la unica seccion; el logo ya lleva al inicio
+  // { name: 'Historial médico', href: '/health-record' },
   // MiniPACS (etapa 1): opciones que el paciente no usa; la politica de Medplum no le da esos recursos
   // { name: 'Messages', href: '/Communication' },
   // { name: 'Care Plan', href: '/care-plan' },
